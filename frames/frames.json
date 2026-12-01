@@ -335,5 +335,31 @@
       }
     ],
     "pinned": true
+  },
+  {
+    "name": "Maxine Faye Lee by XineNoir",
+    "src": "frames/maxine-faye-lee-by-xinenoir.png",
+    "w": 426,
+    "h": 1280,
+    "slots": [
+      {
+        "x": 79,
+        "y": 241,
+        "w": 266,
+        "h": 204
+      },
+      {
+        "x": 77,
+        "y": 508,
+        "w": 271,
+        "h": 203
+      },
+      {
+        "x": 81,
+        "y": 774,
+        "w": 270,
+        "h": 202
+      }
+    ]
   }
 ]
