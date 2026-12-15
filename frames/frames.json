@@ -359,8 +359,7 @@
         "w": 270,
         "h": 202
       }
-    ],
-    "pinned": true
+    ]
   },
   {
     "name": "Rise&Flow by Daisyne",
@@ -392,6 +391,7 @@
         "w": 416,
         "h": 278
       }
-    ]
+    ],
+    "pinned": true
   }
 ]
