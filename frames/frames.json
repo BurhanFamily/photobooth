@@ -393,5 +393,25 @@
       }
     ],
     "pinned": true
+  },
+  {
+    "name": "Ayo Senyumlah Spesial Aniversary Concert",
+    "src": "frames/ayo-senyumlah-spesial-aniversary-concert.png",
+    "w": 426,
+    "h": 1280,
+    "slots": [
+      {
+        "x": 37,
+        "y": 22,
+        "w": 353,
+        "h": 476
+      },
+      {
+        "x": 38,
+        "y": 509,
+        "w": 354,
+        "h": 473
+      }
+    ]
   }
 ]
