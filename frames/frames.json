@@ -413,5 +413,19 @@
       }
     ],
     "pinned": true
+  },
+  {
+    "name": "Twibon Spesial Kutipan Youtube x Gita",
+    "src": "frames/twibon-spesial-kutipan-youtube-x-gita.png",
+    "w": 1280,
+    "h": 1280,
+    "slots": [
+      {
+        "x": 41,
+        "y": 47,
+        "w": 1208,
+        "h": 1213
+      }
+    ]
   }
 ]
