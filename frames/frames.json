@@ -413,5 +413,19 @@
       }
     ],
     "pinned": true
+  },
+  {
+    "name": "Kutipan Youtube x Gita Sekar",
+    "src": "frames/kutipan-youtube-x-gita-sekar.png",
+    "w": 1280,
+    "h": 1280,
+    "slots": [
+      {
+        "x": 12,
+        "y": 21,
+        "w": 1240,
+        "h": 1250
+      }
+    ]
   }
 ]
