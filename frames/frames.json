@@ -411,8 +411,7 @@
         "w": 354,
         "h": 473
       }
-    ],
-    "pinned": true
+    ]
   },
   {
     "name": "HAGIA SOPHIA TRIMDIM",
@@ -456,6 +455,7 @@
         "w": 384,
         "h": 262
       }
-    ]
+    ],
+    "pinned": true
   }
 ]
